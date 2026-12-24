@@ -1,0 +1,44 @@
+{
+  "name": "onesource-studio",
+  "version": "1.0.0",
+  "description": "Local-First AI Content Repurposing CLI — Turn 1 note or script into YouTube Shorts, Threads, Instagram 5-slide Carousel, and Newsletter drafts.",
+  "type": "module",
+  "main": "./src/repurpose.js",
+  "exports": {
+    ".": "./src/repurpose.js"
+  },
+  "bin": {
+    "onesource": "./bin/onesource.js",
+    "onesource-studio": "./bin/onesource.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/onesource.js --input examples/sample-note.md --format all --lang ko"
+  },
+  "keywords": [
+    "content-repurposing",
+    "creator-tools",
+    "cli",
+    "local-first",
+    "youtube-shorts",
+    "threads",
+    "instagram-carousel",
+    "newsletter",
+    "byok",
+    "ollama",
+    "gemini",
+    "openai"
+  ],
+  "author": "OneSource Studio Contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
