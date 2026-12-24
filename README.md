@@ -33,7 +33,7 @@ Feed **one** Markdown note, blog post, or rough script into `onesource-studio` a
 
 ```bash
 # 1) Clone & run immediately (Node 20+ / 22+)
-git clone https://github.com/YOUR_USERNAME/onesource-studio.git
+git clone https://github.com/jchanghun7/onesource-studio.git
 cd onesource-studio
 
 # Run the built-in Korean demo
@@ -132,7 +132,7 @@ Running `onesource -i examples/sample-note.md -f youtube -l ko`:
 | **Brand Voice Calibration & Multi-Account Presets** | — | ✅ Included |
 | **Price** | **$0 Forever (MIT)** | **One-time purchase (No subscription)** |
 
-👉 **Get the Pro Pack (1-time payment, lifetime updates):** [OneSource Studio Pro Pack → `[YOUR_GUMROAD_LINK]`]([YOUR_GUMROAD_LINK])
+👉 **Get the Pro Pack (1-time payment, lifetime updates):** [OneSource Studio Pro Pack → OneSource Lab Store](https://ctee.kr/place/onesourcelab)
 
 ---
 
@@ -142,7 +142,7 @@ If `onesource-studio` saves you hours every week:
 
 - ⭐ **Star this repository** so more solo builders & creators discover it!
 - 💖 **Sponsor on GitHub Sponsors** to fund new channel adapters (LinkedIn, X, Blog SEO) and Web Studio features.
-- ⚡ **Grab the Pro Pack** at `[YOUR_GUMROAD_LINK]` to support ongoing open-source maintenance.
+- ⚡ **Grab the Pro Pack** at [OneSource Lab Store (CTEE)](https://ctee.kr/place/onesourcelab) to support ongoing open-source maintenance.
 
 ---
 
