@@ -126,13 +126,13 @@ Running `onesource -i examples/sample-note.md -f youtube -l ko`:
 | Zero Dependencies & 100% Offline Local Engine | ✅ Included | ✅ Included |
 | Bilingual Output (`ko` / `en`) | ✅ Included | ✅ Included |
 | BYOK Support (Gemini / OpenAI / Ollama) | ✅ Included | ✅ Included |
-| **50+ Battle-Tested Viral Hook & Niche Prompt Templates (KR/EN)** | — | ✅ Included |
-| **Web Studio UI + Instagram Carousel PNG/HTML Card Exporter** | — | ✅ Included |
-| **Obsidian & Notion 1-Click Auto-Sync Workflow Scripts** | — | ✅ Included |
-| **Brand Voice Calibration & Multi-Account Presets** | — | ✅ Included |
+| **50+ Battle-Tested Viral Hook Library (KR/EN) + 30-Day Playbook + KPI CSV** | — | ✅ Included |
+| **Web Studio UI + 1080×1350 PNG Card-News Maker (6 Themes)** | — | ✅ Included |
+| **YouTube & Threads Live CTR Feed Simulator + A/B Tester + HD Thumbnail Builder** | — | ✅ Included |
+| **One-Click Dashboard Launcher (`00_START-HERE.html`) — 100% Offline** | — | ✅ Included |
 | **Price** | **$0 Forever (MIT)** | **One-time purchase (No subscription)** |
 
-👉 **Get the Pro Pack (1-time payment, lifetime updates):** [OneSource Studio Pro Pack → OneSource Lab Store](https://ctee.kr/place/onesourcelab)
+👉 **Get the Pro Pack v2.0 (7-in-1 Local Suite, 1-time payment):** [OneSource Studio Pro Pack v2.0 → Direct Download](https://ctee.kr/item/store/137811)
 
 ---
 
@@ -142,7 +142,7 @@ If `onesource-studio` saves you hours every week:
 
 - ⭐ **Star this repository** so more solo builders & creators discover it!
 - 💖 **Sponsor on GitHub Sponsors** to fund new channel adapters (LinkedIn, X, Blog SEO) and Web Studio features.
-- ⚡ **Grab the Pro Pack** at [OneSource Lab Store (CTEE)](https://ctee.kr/place/onesourcelab) to support ongoing open-source maintenance.
+- ⚡ **Grab the Pro Pack v2.0** at [OneSource Lab Store](https://ctee.kr/item/store/137811) to support ongoing open-source maintenance.
 
 ---
 
